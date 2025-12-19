@@ -1,0 +1,69 @@
+<div class="home-container">
+  <div class="welcome-section">
+    <h1>Welcome to FTC Scouting</h1>
+    <p class="subtitle">2025-2026 Decode Season</p>
+    <p class="description">
+      Track robot performance, analyze team data, and make informed strategic decisions 
+      for your FTC team during the Decode season.
+    </p>
+  </div>
+
+  <div class="quick-actions">
+    <h2>Quick Actions</h2>
+    <div class="action-grid">
+      <div class="action-card" routerLink="/scouting">
+        <div class="action-icon">📝</div>
+        <h3>Scout a Match</h3>
+        <p>Record robot performance during matches</p>
+      </div>
+      
+      <div class="action-card" routerLink="/teams">
+        <div class="action-icon">👥</div>
+        <h3>Manage Teams</h3>
+        <p>Add and organize team information</p>
+      </div>
+      
+      <div class="action-card" routerLink="/analysis">
+        <div class="action-icon">📊</div>
+        <h3>View Analytics</h3>
+        <p>Analyze performance data and trends</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="game-info">
+    <h2>2025-2026 Decode Season</h2>
+    <div class="game-elements">
+      <div class="element-card">
+        <h4>🤖 Autonomous Period</h4>
+        <p>30-second autonomous period with sample and specimen scoring</p>
+      </div>
+      <div class="element-card">
+        <h4>🎮 Teleop Period</h4>
+        <p>2-minute driver-controlled period with advanced scoring opportunities</p>
+      </div>
+      <div class="element-card">
+        <h4>🏁 Endgame</h4>
+        <p>30-second endgame with hanging and parking challenges</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats-overview">
+    <h2>Current Statistics</h2>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number">{{ totalMatches }}</div>
+        <div class="stat-label">Matches Scouted</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">{{ totalTeams }}</div>
+        <div class="stat-label">Teams Tracked</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">{{ averageScore }}</div>
+        <div class="stat-label">Average Score</div>
+      </div>
+    </div>
+  </div>
+</div>

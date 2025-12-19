@@ -1,0 +1,37 @@
+<div class="app-container">
+  <header class="app-header">
+    <div class="header-content">
+      <h1 class="app-title">
+        <span class="ftc-logo">🤖</span>
+        FTC Scouting App
+        <span class="season-badge">2025-2026 Decode</span>
+      </h1>
+      <nav class="main-nav">
+        <a routerLink="/home" routerLinkActive="active" class="nav-link">
+          <span class="nav-icon">🏠</span>
+          Home
+        </a>
+        <a routerLink="/scouting" routerLinkActive="active" class="nav-link">
+          <span class="nav-icon">📝</span>
+          Scout Match
+        </a>
+        <a routerLink="/teams" routerLinkActive="active" class="nav-link">
+          <span class="nav-icon">👥</span>
+          Teams
+        </a>
+        <a routerLink="/analysis" routerLinkActive="active" class="nav-link">
+          <span class="nav-icon">📊</span>
+          Analysis
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <router-outlet></router-outlet>
+  </main>
+
+  <footer class="app-footer">
+    <p>&copy; 2025 FTC Scouting App - Built for the Decode Season</p>
+  </footer>
+</div>
